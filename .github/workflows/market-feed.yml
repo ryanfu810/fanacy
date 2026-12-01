@@ -46,6 +46,7 @@ jobs:
         if: always()
         run: |
           if [ ! -f data/latest.json ]; then exit 1; fi
+          python -c "import json,os; d=json.load(open('data/latest.json')); assert d['run_id']==os.environ['GITHUB_RUN_ID'], 'Refusing to publish a snapshot from an older run'"
           cat data/latest.md >> "$GITHUB_STEP_SUMMARY"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

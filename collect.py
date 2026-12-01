@@ -74,7 +74,9 @@ def parse_tencent(text, url, digest):
                              'index' if symbol in INDEXES else 'exchange_traded_fund', digest,
                              previous_close=prev, change_pct=round((float(fields[3])/prev-1)*100, 4),
                              currency='CNY', unit='index_points' if symbol in INDEXES else 'CNY/share',
-                             timezone_basis='source local market time: Asia/Shanghai'))
+                             timezone_basis='source local market time: Asia/Shanghai',
+                             timestamp_kind='provider_update_time',
+                             timestamp_note='源站更新时间可能晚于收市，不代表最后成交时间；需另查交易日与交易时段'))
     expected = set(INDEXES) | set(ETFS)
     if {q['symbol'] for q in records} != expected:
         raise ValueError('missing A-share index or ETF quotes')
@@ -109,7 +111,9 @@ def parse_yahoo(payload, symbol, url, digest):
     if meta.get('instrumentType') != 'FUTURE' or meta.get('symbol') != symbol+'=F':
         raise ValueError('provider did not identify the requested futures instrument')
     stamp = datetime.fromtimestamp(int(meta['regularMarketTime']), timezone.utc)
-    prev = meta.get('chartPreviousClose') or meta.get('previousClose')
+    # chartPreviousClose belongs to the start of the requested chart window,
+    # not necessarily yesterday; using it for a daily return fabricates gains.
+    prev = meta.get('previousClose') or meta.get('regularMarketPreviousClose')
     price = positive(meta['regularMarketPrice'])
     return [quote(symbol, meta.get('shortName', symbol+' futures'), price, stamp,
                   'Yahoo Finance', url, 'futures', digest,
@@ -117,6 +121,7 @@ def parse_yahoo(payload, symbol, url, digest):
                   provider_symbol=meta['symbol'], exchange=meta.get('exchangeName'),
                   contract_note='供应商近月连续代码；合约月份以供应商名称为准，换月可能产生价差',
                   previous_close=prev,
+                  change_basis='provider previous session close' if prev else 'unavailable; chart-window baseline is not daily previous close',
                   change_pct=round((price/positive(prev)-1)*100,4) if prev else None,
                   delay_minutes=meta.get('exchangeDataDelayedBy'),
                   delay_note='免费延迟行情；未披露延迟分钟数时留空，age_seconds 只表示报价年龄',
@@ -198,7 +203,8 @@ def fund():
 def render(report):
     lines = ['# 基金市场数据快照', '', f"采集完成：{report['generated_at']}（北京时间）", '',
              f"采集状态：**{report['status']}**。运行标识：`{report['run_id']}`", '',
-             '报价时间来自数据源；采集时间不代表报价时间。报价年龄不等于交易所授权延迟。', '',
+             '时间来自数据源；腾讯时间是源站更新时间，可能晚于收市，并非最后成交时间。采集时间不代表报价时间。报价年龄不等于交易所授权延迟。',
+             '涨跌幅缺失表示未取得可核实的上一交易时段收盘基准，不使用多日图表起点代替昨收。', '',
              '| 品种 | 价格 | 单位 | 涨跌幅% | 源报价时间 | 来源 | 时效 |',
              '|---|---:|---|---:|---|---|---|']
     for q in report['quotes']:

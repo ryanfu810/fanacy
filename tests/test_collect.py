@@ -35,5 +35,15 @@ class DataIntegrityTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             collect.parse_tencent('', 'url', 'hash')
 
+    def test_multiday_chart_baseline_is_not_daily_previous_close(self):
+        meta={'symbol':'NQ=F','instrumentType':'FUTURE', 'regularMarketTime':int(datetime.now(timezone.utc).timestamp()),
+              'regularMarketPrice':200, 'chartPreviousClose':100}
+        row=collect.parse_yahoo({'chart':{'result':[{'meta':meta}]}},'NQ','url','hash')[0]
+        self.assertIsNone(row['change_pct'])
+        self.assertIsNone(row['previous_close'])
+        meta['previousClose']=190
+        row=collect.parse_yahoo({'chart':{'result':[{'meta':meta}]}},'NQ','url','hash')[0]
+        self.assertEqual(row['change_pct'],5.2632)
+
 if __name__=='__main__':
     unittest.main()
