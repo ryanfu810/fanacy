@@ -1,0 +1,2 @@
+akshare==1.20.70
+curl_cffi==0.17.0
