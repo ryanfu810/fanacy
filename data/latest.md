@@ -1,34 +1,34 @@
 # 基金市场数据快照
 
-采集完成：2026-12-10T04:44:59+08:00（北京时间）
+采集完成：2026-12-11T06:30:46+08:00（北京时间）
 
-采集状态：**complete**。运行标识：`48401116262`
+采集状态：**complete**。运行标识：`48663073726`
 
 时间来自数据源；腾讯时间是源站更新时间，可能晚于收市，并非最后成交时间。采集时间不代表报价时间。报价年龄不等于交易所授权延迟。
 涨跌幅缺失表示未取得可核实的上一交易时段收盘基准，不使用多日图表起点代替昨收。
 
 | 品种 | 价格 | 单位 | 涨跌幅% | 源报价时间 | 来源 | 时效 |
 |---|---:|---|---:|---|---|---|
-| E-Mini S&P 500 Dec 26 (ES) | 7188.75 | index_points | None | 2026-12-10T04:34:56+08:00 | Yahoo Finance | within_30_minutes |
-| Nasdaq 100 Dec 26 (NQ) | 26489.5 | index_points | None | 2026-12-10T04:34:56+08:00 | Yahoo Finance | within_30_minutes |
-| 伦敦金（现货黄金） (XAU/USD) | 3822.74 | USD/troy_ounce | 1.7049 | 2026-12-10T04:44:00+08:00 | 新浪财经：伦敦金现货参考/CFD报价 | within_30_minutes |
-| 上证指数 (sh000001) | 3635.07 | index_points | -0.1242 | 2026-12-09T16:14:27+08:00 | 腾讯财经 | older_than_30_minutes |
-| 沪深300 (sh000300) | 3995.85 | index_points | -0.4482 | 2026-12-09T16:14:09+08:00 | 腾讯财经 | older_than_30_minutes |
-| 中证500 (sh000905) | 6494.16 | index_points | -0.4481 | 2026-12-09T16:14:09+08:00 | 腾讯财经 | older_than_30_minutes |
-| 沪深300ETF华泰柏瑞 (sh510300) | 4.069 | CNY/share | -0.4648 | 2026-12-09T16:14:46+08:00 | 腾讯财经 | older_than_30_minutes |
-| 中证500ETF南方 (sh510500) | 6.532 | CNY/share | -0.4116 | 2026-12-09T16:14:46+08:00 | 腾讯财经 | older_than_30_minutes |
-| 医药ETF易方达 (sh512010) | 0.386 | CNY/share | -1.7812 | 2026-12-09T16:14:59+08:00 | 腾讯财经 | older_than_30_minutes |
-| 半导体ETF国联安 (sh512480) | 0.827 | CNY/share | 0.2424 | 2026-12-09T16:14:43+08:00 | 腾讯财经 | older_than_30_minutes |
-| 军工ETF国泰 (sh512660) | 0.968 | CNY/share | -1.0225 | 2026-12-09T16:14:55+08:00 | 腾讯财经 | older_than_30_minutes |
-| 红利ETF易方达 (sh515180) | 1.366 | CNY/share | -0.5822 | 2026-12-09T16:14:57+08:00 | 腾讯财经 | older_than_30_minutes |
-| 光伏ETF华泰柏瑞 (sh515790) | 0.647 | CNY/share | -0.6144 | 2026-12-09T16:14:54+08:00 | 腾讯财经 | older_than_30_minutes |
-| 黄金ETF华安 (sh518880) | 7.655 | CNY/share | -0.842 | 2026-12-09T16:14:37+08:00 | 腾讯财经 | older_than_30_minutes |
-| 创业板ETF易方达 (sz159915) | 2.32 | CNY/share | -1.2766 | 2026-12-09T16:14:48+08:00 | 腾讯财经 | older_than_30_minutes |
-| 深证成指 (sz399001) | 10667.45 | index_points | -0.9354 | 2026-12-09T16:14:27+08:00 | 腾讯财经 | older_than_30_minutes |
-| 创业板指 (sz399006) | 2304.29 | index_points | -1.3507 | 2026-12-09T16:14:42+08:00 | 腾讯财经 | older_than_30_minutes |
+| E-Mini S&P 500 Dec 26 (ES) | 7040.25 | index_points | None | 2026-12-11T05:59:59+08:00 | Yahoo Finance | older_than_30_minutes |
+| Nasdaq 100 Dec 26 (NQ) | 25933.75 | index_points | None | 2026-12-11T05:59:59+08:00 | Yahoo Finance | older_than_30_minutes |
+| 伦敦金（现货黄金） (XAU/USD) | 3682.7 | USD/troy_ounce | -3.9107 | 2026-12-11T05:58:00+08:00 | 新浪财经：伦敦金现货参考/CFD报价 | older_than_30_minutes |
+| 上证指数 (sh000001) | 3652.71 | index_points | 0.4853 | 2026-12-10T16:14:27+08:00 | 腾讯财经 | older_than_30_minutes |
+| 沪深300 (sh000300) | 4016.95 | index_points | 0.528 | 2026-12-10T16:14:09+08:00 | 腾讯财经 | older_than_30_minutes |
+| 中证500 (sh000905) | 6561.45 | index_points | 1.0362 | 2026-12-10T16:14:09+08:00 | 腾讯财经 | older_than_30_minutes |
+| 沪深300ETF华泰柏瑞 (sh510300) | 4.093 | CNY/share | 0.5898 | 2026-12-10T16:14:48+08:00 | 腾讯财经 | older_than_30_minutes |
+| 中证500ETF南方 (sh510500) | 6.6 | CNY/share | 1.041 | 2026-12-10T16:14:48+08:00 | 腾讯财经 | older_than_30_minutes |
+| 医药ETF易方达 (sh512010) | 0.388 | CNY/share | 0.5181 | 2026-12-10T16:14:54+08:00 | 腾讯财经 | older_than_30_minutes |
+| 半导体ETF国联安 (sh512480) | 0.835 | CNY/share | 0.9674 | 2026-12-10T16:14:45+08:00 | 腾讯财经 | older_than_30_minutes |
+| 军工ETF国泰 (sh512660) | 0.97 | CNY/share | 0.2066 | 2026-12-10T16:14:57+08:00 | 腾讯财经 | older_than_30_minutes |
+| 红利ETF易方达 (sh515180) | 1.371 | CNY/share | 0.366 | 2026-12-10T16:14:48+08:00 | 腾讯财经 | older_than_30_minutes |
+| 光伏ETF华泰柏瑞 (sh515790) | 0.652 | CNY/share | 0.7728 | 2026-12-10T16:14:56+08:00 | 腾讯财经 | older_than_30_minutes |
+| 黄金ETF华安 (sh518880) | 7.709 | CNY/share | 0.7054 | 2026-12-10T16:14:39+08:00 | 腾讯财经 | older_than_30_minutes |
+| 创业板ETF易方达 (sz159915) | 2.355 | CNY/share | 1.5086 | 2026-12-10T16:15:00+08:00 | 腾讯财经 | older_than_30_minutes |
+| 深证成指 (sz399001) | 10795.1 | index_points | 1.1966 | 2026-12-10T16:14:30+08:00 | 腾讯财经 | older_than_30_minutes |
+| 创业板指 (sz399006) | 2339.31 | index_points | 1.5198 | 2026-12-10T16:14:45+08:00 | 腾讯财经 | older_than_30_minutes |
 
-016702：银华海外数字经济量化选股混合发起式(QDII)C，单位净值 **1.7278**，所属日 **2026-12-08**。
-来源：AKShare fund_open_fund_info_em / 东方财富-天天基金。历史记录 815 条。
+016702：银华海外数字经济量化选股混合发起式(QDII)C，单位净值 **1.7332**，所属日 **2026-12-09**。
+来源：AKShare fund_open_fund_info_em / 东方财富-天天基金。历史记录 816 条。
 
 nav_date 是净值所属日；源站未提供准确公布时刻。不是盘中估值，不能当作今日收益。
 
