@@ -1,17 +1,17 @@
 # 基金市场数据快照
 
-采集完成：2026-12-31T22:23:33+08:00（北京时间）
+采集完成：2027-01-01T22:52:54+08:00（北京时间）
 
-采集状态：**complete**。运行标识：`52981062462`
+采集状态：**complete**。运行标识：`53154605186`
 
 时间来自数据源；腾讯时间是源站更新时间，可能晚于收市，并非最后成交时间。采集时间不代表报价时间。报价年龄不等于交易所授权延迟。
 涨跌幅缺失表示未取得可核实的上一交易时段收盘基准，不使用多日图表起点代替昨收。
 
 | 品种 | 价格 | 单位 | 涨跌幅% | 源报价时间 | 来源 | 时效 |
 |---|---:|---|---:|---|---|---|
-| E-Mini S&P 500 Mar 27 (ES) | 7364.75 | index_points | None | 2026-12-31T22:04:59+08:00 | Yahoo Finance | within_30_minutes |
-| Nasdaq 100 Mar 27 (NQ) | 27700.75 | index_points | None | 2026-12-31T22:04:59+08:00 | Yahoo Finance | within_30_minutes |
-| 伦敦金（现货黄金） (XAU/USD) | 3590.1 | USD/troy_ounce | 1.8064 | 2026-12-31T22:23:00+08:00 | 新浪财经：伦敦金现货参考/CFD报价 | within_30_minutes |
+| E-Mini S&P 500 Mar 27 (ES) | 7306.0 | index_points | None | 2027-01-01T05:59:58+08:00 | Yahoo Finance | older_than_30_minutes |
+| Nasdaq 100 Mar 27 (NQ) | 27471.0 | index_points | None | 2027-01-01T05:59:57+08:00 | Yahoo Finance | older_than_30_minutes |
+| 伦敦金（现货黄金） (XAU/USD) | 3577.03 | USD/troy_ounce | 1.4357 | 2027-01-01T05:57:00+08:00 | 新浪财经：伦敦金现货参考/CFD报价 | older_than_30_minutes |
 | 上证指数 (sh000001) | 3610.97 | index_points | 0.7646 | 2026-12-31T16:14:27+08:00 | 腾讯财经 | older_than_30_minutes |
 | 沪深300 (sh000300) | 3985.8 | index_points | 0.893 | 2026-12-31T16:14:09+08:00 | 腾讯财经 | older_than_30_minutes |
 | 中证500 (sh000905) | 6444.33 | index_points | 2.1064 | 2026-12-31T16:14:09+08:00 | 腾讯财经 | older_than_30_minutes |
